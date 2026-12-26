@@ -1,6 +1,8 @@
 <h3 align="center">Connect</h3>
 
-<a id="connect-wave"><img src="icons/wave.svg" alt="" width="100%"></a>
+<p align="center">
+  <a id="connect-divider"><img src="icons/divider.svg" alt="" width="480" align="absmiddle"></a>
+</p>
 
 <p align="center">
   <a href="https://byronpolley.com"><kbd><img src="icons/globe.svg" alt="Website" width="16" height="16" align="absmiddle"> byronpolley.com</kbd></a>
@@ -12,20 +14,40 @@
 </p>
 
 <h3 align="center">
-  <a id="polyphonic"><img src="icons/polyphonic.svg" alt="" width="27" height="27" align="absmiddle"></a>&nbsp; <a href="https://polyphonic.io/?ref=github">Polyphonic</a> · Agentic Software Studio
+  <a id="polyphonic"><img src="icons/polyphonic.svg" alt="" width="27" height="27" align="absmiddle"></a>&nbsp; <a href="https://polyphonic.io/?ref=github">Polyphonic</a>
 </h3>
 
 <a id="wave"><img src="icons/wave.svg" alt="" width="100%"></a>
 
-### <a id="chain"><img src="icons/chain.png" alt="" width="24" height="24" align="absmiddle"></a>&nbsp; [Chain](https://chainpasswords.com/?ref=github) · Open-source password manager for humans and agents.
+<p align="center">
+  <a id="chain"><img src="icons/chain.png" alt="" width="44" height="44"></a><br>
+  <strong><a href="https://chainpasswords.com/?ref=github">Chain</a></strong><br>
+  Open-source password manager for humans and agents.
+</p>
 
-### <a id="hypo"><img src="icons/hypo.png" alt="" width="24" height="24" align="absmiddle"></a>&nbsp; [Hypo](https://hypo.health/?ref=github) · Symptom tracking for complex care.
+<p align="center">
+  <a id="hypo"><img src="icons/hypo.png" alt="" width="44" height="44"></a><br>
+  <strong><a href="https://hypo.health/?ref=github">Hypo</a></strong><br>
+  Symptom tracking for complex care.
+</p>
 
-### <a id="stackarr"><img src="icons/stackarr.svg" alt="" width="24" height="24" align="absmiddle"></a>&nbsp; [Stackarr](https://stackarr.app) · Docker dashboard for homelab administration.
+<p align="center">
+  <a id="stackarr"><img src="icons/stackarr.svg" alt="" width="44" height="44"></a><br>
+  <strong><a href="https://stackarr.app">Stackarr</a></strong><br>
+  Docker dashboard for homelab administration.
+</p>
 
-### <a id="monokit"><img src="icons/monokit.svg" alt="" width="24" height="24" align="absmiddle"></a>&nbsp; [MonoKit](https://monokit.dev/?ref=github) · Harness-as-code starter for web apps and APIs.
+<p align="center">
+  <a id="monokit"><img src="icons/monokit.svg" alt="" width="44" height="44"></a><br>
+  <strong><a href="https://monokit.dev/?ref=github">MonoKit</a></strong><br>
+  Harness-as-code starter for web apps and APIs.
+</p>
 
-### <a id="polylink"><img src="icons/polylink-black.svg" alt="" width="24" height="24" align="absmiddle"></a>&nbsp; [polylink](https://poly.link/?ref=github) · Digital storefronts with stablecoin checkout.
+<p align="center">
+  <a id="polylink"><img src="icons/polylink-black.svg" alt="" width="44" height="44"></a><br>
+  <strong><a href="https://poly.link/?ref=github">polylink</a></strong><br>
+  Digital storefronts with stablecoin checkout.
+</p>
 
 <br>
 

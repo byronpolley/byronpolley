@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 16" fill="none">
+  <style>
+    @media (prefers-color-scheme: light) {
+      g { filter: brightness(.68) saturate(1.6); }
+    }
+  </style>
+  <defs>
+    <linearGradient id="pearl" gradientUnits="userSpaceOnUse" x2="480">
+      <stop stop-color="#98a5ba" stop-opacity="0"/>
+      <stop offset=".33" stop-color="#98a5ba" stop-opacity=".6"/>
+      <stop offset=".41" stop-color="#97e3d7"/>
+      <stop offset=".47" stop-color="#ecf5aa"/>
+      <stop offset=".53" stop-color="#ffb9d9"/>
+      <stop offset=".59" stop-color="#bfbce9"/>
+      <stop offset=".67" stop-color="#98a5ba" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#98a5ba" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <path stroke="url(#pearl)" d="M0 8H166M314 8H480"/>
+    <path fill="url(#pearl)" d="M160 8.5 193 4 187 10 211 2 203 12 231 1 222 13 251 0 241 13 269 1 260 12 289 3 282 10 320 7.5 276 13 283 6 254 15 263 5 235 16 244 4 216 16 225 5 197 15 205 6 181 13 187 6Z"/>
+  </g>
+</svg>
