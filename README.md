@@ -7,18 +7,21 @@
   <a href="https://www.youtube.com/@byron.polley"><kbd><img src="icons/youtube.svg" alt="YouTube" width="18" height="18" align="absmiddle"> @byron.polley</kbd></a>
 </p>
 
-### <a id="polyphonic"><img src="icons/polyphonic.svg" alt="" width="27" height="27" align="absmiddle"></a>&nbsp; [Polyphonic](https://polyphonic.io/?ref=github) · Agentic Software Studio
+<a id="wave"><img src="icons/wave.svg" alt="" width="100%"></a>
 
-<a id="chain"><img src="icons/chain.png" alt="" width="20" height="20" align="absmiddle"></a>&nbsp; **[Chain](https://chainpasswords.com/?ref=github)** - Open-source password manager for humans and agents.
+## <a id="polyphonic"><img src="icons/polyphonic.svg" alt="" width="30" height="30" align="absmiddle"></a>&nbsp; [Polyphonic](https://polyphonic.io/?ref=github) · Agentic Software Studio
 
-<a id="hypo"><img src="icons/hypo.png" alt="" width="20" height="20" align="absmiddle"></a>&nbsp; **[Hypo](https://hypo.health/?ref=github)** - Symptom tracking for complex care.
+### <a id="chain"><img src="icons/chain.png" alt="" width="24" height="24" align="absmiddle"></a>&nbsp; [Chain](https://chainpasswords.com/?ref=github) · Open-source password manager for humans and agents.
 
-<a id="stackarr"><img src="icons/stackarr.svg" alt="" width="20" height="20" align="absmiddle"></a>&nbsp; **[Stackarr](https://stackarr.app)** - Docker dashboard for self-hosted apps.
+### <a id="hypo"><img src="icons/hypo.png" alt="" width="24" height="24" align="absmiddle"></a>&nbsp; [Hypo](https://hypo.health/?ref=github) · Symptom tracking for complex care.
 
-<a id="monokit"><img src="icons/monokit.svg" alt="" width="20" height="20" align="absmiddle"></a>&nbsp; **[MonoKit](https://monokit.dev/?ref=github)** - Full-stack starter for web apps and APIs.
+### <a id="stackarr"><img src="icons/stackarr.svg" alt="" width="24" height="24" align="absmiddle"></a>&nbsp; [Stackarr](https://stackarr.app) · Docker dashboard for homelab administration.
 
-<a id="polylink"><img src="icons/polylink.svg" alt="" width="20" height="20" align="absmiddle"></a>&nbsp; **[polylink](https://poly.link/?ref=github)** - Digital storefronts with stablecoin checkout.
-<br><br>
+### <a id="monokit"><img src="icons/monokit.svg" alt="" width="24" height="24" align="absmiddle"></a>&nbsp; [MonoKit](https://monokit.dev/?ref=github) · Harness-as-code starter for web apps and APIs.
+
+### <a id="polylink"><img src="icons/polylink.svg" alt="" width="24" height="24" align="absmiddle"></a>&nbsp; [polylink](https://poly.link/?ref=github) · Digital storefronts with stablecoin checkout.
+
+<br>
 
 <p align="center">
   <img

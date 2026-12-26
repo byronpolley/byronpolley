@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 40" fill="none">
+  <style>
+    @media (prefers-color-scheme: light) {
+      g { filter: brightness(.68) saturate(1.6); }
+    }
+  </style>
+  <defs>
+    <linearGradient id="pearl" gradientUnits="userSpaceOnUse" x1="0" x2="800">
+      <stop stop-color="#98a5ba" stop-opacity="0"/>
+      <stop offset=".24" stop-color="#98a5ba" stop-opacity=".5"/>
+      <stop offset=".4" stop-color="#97e3d7"/>
+      <stop offset=".46" stop-color="#e2e9ae"/>
+      <stop offset=".52" stop-color="#ffb9d9"/>
+      <stop offset=".6" stop-color="#b0a9ee"/>
+      <stop offset=".76" stop-color="#98a5ba" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#98a5ba" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g stroke="url(#pearl)" stroke-width="1.4">
+    <path d="M0 20H222C270 20 286 11 314 20S350 44 378 20 412-4 444 20 482 12 512 20 558 20 582 20H800"/>
+    <path d="M222 20C268 20 290 26 318 20S350 1 382 20 426 44 450 20 492 26 516 20 558 20 582 20" opacity=".72"/>
+    <path d="M222 20C276 20 295 37 330 20S371-6 400 20 439 46 470 20 536 20 582 20" opacity=".62"/>
+    <path d="M222 20C270 20 310 8 338 20S379 42 412 20 451 3 484 20 537 20 582 20" opacity=".48"/>
+  </g>
+</svg>
