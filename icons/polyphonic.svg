@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="52 46.75 64.35 64.35">
+<title>Polyphonic</title>
+<style>
+  @media (prefers-color-scheme: light) {
+    g[mask] { filter: brightness(.77) saturate(1.8); }
+  }
+</style>
+<defs>
+<mask id="ink" maskUnits="userSpaceOnUse" x="48" y="42" width="66" height="76"><g fill="white"><path d="M60.3638 110.846V70.9786A23.9783 23.9783 0 0 1 75.643488 48.6337344V110.846Z"/><path d="M79.472388 47.4999975A23.9783 23.9783 0 1 1 79.472388 94.4572025V78.1863566A8.698612 8.698612 0 1 0 79.472388 63.7708434Z"/></g></mask>
+<linearGradient id="sky" gradientUnits="userSpaceOnUse" x1="-2" y1="6" x2="47" y2="34">
+  <stop stop-color="#719ca2"/><stop offset=".165" stop-color="#a8ffeb"/>
+  <stop offset=".34" stop-color="#ecf5aa"/><stop offset=".5" stop-color="#f7b9d9"/>
+  <stop offset=".69" stop-color="#bfbce9"/><stop offset=".88" stop-color="#e6c3db"/>
+  <stop offset="1" stop-color="#a7b3c5"/>
+</linearGradient>
+<radialGradient id="return" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(23 94) rotate(34) scale(109 82)">
+  <stop stop-color="#748498"/><stop offset=".32" stop-color="#aab8c5"/>
+  <stop offset=".51" stop-color="#c2e5e4"/><stop offset=".63" stop-color="#e2e4d6"/>
+  <stop offset=".71" stop-color="#e1cee1"/><stop offset=".84" stop-color="#bfbce9"/>
+  <stop offset=".94" stop-color="#a9a7c8"/><stop offset="1" stop-color="#afa6c2"/>
+</radialGradient>
+<linearGradient id="shade" gradientUnits="userSpaceOnUse" x1="-3" y1="26" x2="65" y2="19">
+  <stop stop-color="#676980"/><stop offset=".4" stop-color="#56546f"/>
+  <stop offset=".68" stop-color="#73677e"/><stop offset="1" stop-color="#8e8297"/>
+</linearGradient>
+<linearGradient id="light" gradientUnits="userSpaceOnUse" x1="-3" y1="26" x2="65" y2="19">
+  <stop stop-color="#d6f3ec"/><stop offset=".4" stop-color="#fff9ed"/>
+  <stop offset=".68" stop-color="#faf1f8"/><stop offset="1" stop-color="#dee4f3"/>
+</linearGradient>
+<filter id="soft" filterUnits="userSpaceOnUse" x="-28" y="-12" width="110" height="84" color-interpolation-filters="sRGB">
+  <feGaussianBlur stdDeviation="1.6"/>
+</filter>
+</defs>
+<g mask="url(#ink)"><g transform="translate(53 47)">
+  <rect x="-6" y="-6" width="75" height="83" fill="url(#sky)"/>
+  <path d="M-18 29C-1 43 9 38 25 23S47 10 72 23V90H-18Z" fill="url(#return)"/>
+  <g fill="none" filter="url(#soft)">
+    <path d="M-18 29C-1 43 9 38 25 23S47 10 72 23" transform="translate(0 3.1)" stroke="url(#shade)" stroke-width="6.6"/>
+    <path d="M-18 29C-1 43 9 38 25 23S47 10 72 23" transform="translate(0 -2.8)" stroke="url(#light)" stroke-width="6"/>
+  </g>
+</g></g>
+</svg>

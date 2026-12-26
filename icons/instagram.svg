@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      stop:nth-child(3) { stop-color: #ff528f; }
+      stop:last-child { stop-color: #b77aff; }
+    }
+  </style>
+  <radialGradient id="lens" gradientUnits="userSpaceOnUse" cx="5" cy="26" r="29">
+    <stop stop-color="#ffdc63"/>
+    <stop offset=".33" stop-color="#ff6734"/>
+    <stop offset=".66" stop-color="#e52571"/>
+    <stop offset="1" stop-color="#7839cc"/>
+  </radialGradient>
+  <g fill="none" stroke="url(#lens)" stroke-width="2.5">
+    <rect x="1.5" y="1.5" width="21" height="21" rx="6"/>
+    <circle cx="12" cy="12" r="5"/>
+  </g>
+  <circle cx="18.5" cy="5.5" r="1.5" fill="url(#lens)"/>
+</svg>
