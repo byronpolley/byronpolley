@@ -1,8 +1,6 @@
-<svg clip-rule="evenodd" fill-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="2" viewBox="-331.5 0 5838 5838" xmlns="http://www.w3.org/2000/svg">
-  <style>
-    @media (prefers-color-scheme: dark) { g { fill: #b29aff; } }
-  </style>
-  <g fill="#6e56cf" fill-rule="nonzero" transform="scale(4.16667)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000">
+  <rect width="2000" height="2000" rx="440" fill="#8757ff"/>
+  <g fill="#fff" transform="translate(379 299)">
     <path d="m525.717 48.118c8.129-9.186 6.099-11.696-4.55-5.586l-481.53 276.514c-10.649 6.109-10.169 15.167 1.058 20.124l142.679 63.029c11.227 4.946 27.077 1.506 35.205-7.679z"/>
     <path d="m1201.17 339.17c11.24-4.957 11.72-14.015 1.06-20.124l-481.463-276.461c-10.639-6.11-12.69-3.599-4.54 5.586l307.053 346.338c8.14 9.185 23.97 12.636 35.2 7.669z"/>
     <path d="m567.513 1134.71c12.155 1.68 17.154-5.69 11.087-16.34l-355.812-627.261c-6.067-10.681-14.355-9.944-18.425 1.624l-191.087 542.857c-4.069 11.59 2.531 22.45 14.686 24.12z"/>

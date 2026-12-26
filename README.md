@@ -7,19 +7,17 @@
   <a href="https://www.youtube.com/@byron.polley"><kbd><img src="icons/youtube.svg" alt="YouTube" width="18" height="18" align="absmiddle"> @byron.polley</kbd></a>
 </p>
 
-### [<img src="icons/polyphonic.svg" alt="" width="30" height="30" align="absmiddle"> Polyphonic](https://polyphonic.io/?ref=github)
+### <a id="polyphonic"><img src="icons/polyphonic.svg" alt="" width="27" height="27" align="absmiddle"></a>&nbsp; [Polyphonic](https://polyphonic.io/?ref=github) · Agentic Software Studio
 
-Building and scaling an agentic-native portfolio of independent apps:
+<a id="chain"><img src="icons/chain.png" alt="" width="20" height="20" align="absmiddle"></a>&nbsp; **[Chain](https://chainpasswords.com/?ref=github)** - Open-source password manager for humans and agents.
 
-**[<img src="icons/chain.png" alt="" width="20" height="20" align="absmiddle"> Chain](https://chainpasswords.com/?ref=github)** - Open-source password manager for humans and agents.
+<a id="hypo"><img src="icons/hypo.png" alt="" width="20" height="20" align="absmiddle"></a>&nbsp; **[Hypo](https://hypo.health/?ref=github)** - Symptom tracking for complex care.
 
-**[<img src="icons/hypo.svg" alt="" width="20" height="20" align="absmiddle"> Hypo](https://hypo.health/?ref=github)** - Manage your health with personalized AI Medical Memory.
+<a id="stackarr"><img src="icons/stackarr.svg" alt="" width="20" height="20" align="absmiddle"></a>&nbsp; **[Stackarr](https://stackarr.app)** - Docker dashboard for self-hosted apps.
 
-**[<img src="icons/stackarr.svg" alt="" width="20" height="20" align="absmiddle"> Stackarr](https://stackarr.app)** - All-in-one home media server administration system.
+<a id="monokit"><img src="icons/monokit.svg" alt="" width="20" height="20" align="absmiddle"></a>&nbsp; **[MonoKit](https://monokit.dev/?ref=github)** - Full-stack starter for web apps and APIs.
 
-**[<img src="icons/monokit.svg" alt="" width="20" height="20" align="absmiddle"> MonoKit](https://monokit.dev/?ref=github)** - Build production-ready apps faster with the ultimate, AI-friendly, Turborepo toolkit.
-
-**[<img src="icons/polylink.svg" alt="" width="20" height="20" align="absmiddle"> polylink](https://poly.link/?ref=github)** - Stablecoin checkout and onchain profile.
+<a id="polylink"><img src="icons/polylink.svg" alt="" width="20" height="20" align="absmiddle"></a>&nbsp; **[polylink](https://poly.link/?ref=github)** - Digital storefronts with stablecoin checkout.
 <br><br>
 
 <p align="center">
