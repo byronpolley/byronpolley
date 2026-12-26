@@ -52,15 +52,6 @@
       <p>Harness-as-code starter for web apps and APIs.<br><br></p>
     </td>
   </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <h3 align="center">
-        <a id="polylink"><img src="icons/polylink-black.svg" alt="" width="44" height="44"></a><br>
-        <a href="https://poly.link/?ref=github">polylink</a>
-      </h3>
-      <p>Digital storefronts with stablecoin checkout.<br><br></p>
-    </td>
-  </tr>
 </table>
 
 <br>
