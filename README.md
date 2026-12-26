@@ -7,9 +7,11 @@
   <a href="https://www.youtube.com/@byron.polley"><kbd><img src="icons/youtube.svg" alt="YouTube" width="18" height="18" align="absmiddle"> @byron.polley</kbd></a>
 </p>
 
-<a id="wave"><img src="icons/wave.svg" alt="" width="100%"></a>
+<h2 align="center">
+  <a id="polyphonic"><img src="icons/polyphonic.svg" alt="" width="30" height="30" align="absmiddle"></a>&nbsp; <a href="https://polyphonic.io/?ref=github">Polyphonic</a> · Agentic Software Studio
+</h2>
 
-## <a id="polyphonic"><img src="icons/polyphonic.svg" alt="" width="30" height="30" align="absmiddle"></a>&nbsp; [Polyphonic](https://polyphonic.io/?ref=github) · Agentic Software Studio
+<a id="wave"><img src="icons/wave.svg" alt="" width="100%"></a>
 
 ### <a id="chain"><img src="icons/chain.png" alt="" width="24" height="24" align="absmiddle"></a>&nbsp; [Chain](https://chainpasswords.com/?ref=github) · Open-source password manager for humans and agents.
 
