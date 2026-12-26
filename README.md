@@ -1,10 +1,14 @@
-## Connect
+<h3 align="center">Connect</h3>
 
-<p>
+<a id="connect-wave"><img src="icons/wave.svg" alt="" width="100%"></a>
+
+<p align="center">
   <a href="https://byronpolley.com"><kbd><img src="icons/globe.svg" alt="Website" width="16" height="16" align="absmiddle"> byronpolley.com</kbd></a>
   <a href="https://x.com/byron_polley"><kbd><img src="icons/x.svg" alt="X" width="16" height="16" align="absmiddle"> @byron_polley</kbd></a>
   <a href="https://www.instagram.com/byron.polley"><kbd><img src="icons/instagram.svg" alt="Instagram" width="16" height="16" align="absmiddle"> @byron.polley</kbd></a>
   <a href="https://www.youtube.com/@byron.polley"><kbd><img src="icons/youtube.svg" alt="YouTube" width="18" height="18" align="absmiddle"> @byron.polley</kbd></a>
+  <a href="https://discord.com/channels/@me" title="Discord: Add Friend → byronpolley"><kbd><img src="icons/discord.svg" alt="Discord" width="16" height="16" align="absmiddle"> byronpolley</kbd></a>
+  <a href="https://www.reddit.com/user/byronpolley/"><kbd><img src="icons/reddit.svg" alt="Reddit" width="16" height="16" align="absmiddle"> u/byronpolley</kbd></a>
 </p>
 
 <h3 align="center">
