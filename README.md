@@ -7,9 +7,9 @@
   <a href="https://www.youtube.com/@byron.polley"><kbd><img src="icons/youtube.svg" alt="YouTube" width="18" height="18" align="absmiddle"> @byron.polley</kbd></a>
 </p>
 
-<h2 align="center">
-  <a id="polyphonic"><img src="icons/polyphonic.svg" alt="" width="30" height="30" align="absmiddle"></a>&nbsp; <a href="https://polyphonic.io/?ref=github">Polyphonic</a> · Agentic Software Studio
-</h2>
+<h3 align="center">
+  <a id="polyphonic"><img src="icons/polyphonic.svg" alt="" width="27" height="27" align="absmiddle"></a>&nbsp; <a href="https://polyphonic.io/?ref=github">Polyphonic</a> · Agentic Software Studio
+</h3>
 
 <a id="wave"><img src="icons/wave.svg" alt="" width="100%"></a>
 
@@ -21,7 +21,7 @@
 
 ### <a id="monokit"><img src="icons/monokit.svg" alt="" width="24" height="24" align="absmiddle"></a>&nbsp; [MonoKit](https://monokit.dev/?ref=github) · Harness-as-code starter for web apps and APIs.
 
-### <a id="polylink"><img src="icons/polylink.svg" alt="" width="24" height="24" align="absmiddle"></a>&nbsp; [polylink](https://poly.link/?ref=github) · Digital storefronts with stablecoin checkout.
+### <a id="polylink"><img src="icons/polylink-black.svg" alt="" width="24" height="24" align="absmiddle"></a>&nbsp; [polylink](https://poly.link/?ref=github) · Digital storefronts with stablecoin checkout.
 
 <br>
 
